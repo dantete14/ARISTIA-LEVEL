@@ -288,7 +288,7 @@ const Services: React.FC = () => {
     },
     {
       title: 'Chatbots 24/7',
-      description: 'Asistentes que responden, agendan y venden.',
+      description: 'Atención automática 24/7, agendamiento y captura de leads en web y redes.',
       icon: MessageSquare,
       logos: [WhatsAppIcon, FacebookIcon],
       badge: 'Soporte 24/7',
@@ -297,7 +297,7 @@ const Services: React.FC = () => {
     },
     {
       title: 'Auto DMs',
-      description: 'Envía info automática por Instagram.',
+      description: 'Envía info y ofertas automáticas por DM a nuevos seguidores y comentarios.',
       icon: InstagramIcon,
       logos: [InstagramIcon],
       badge: 'Social Growth',
@@ -306,7 +306,7 @@ const Services: React.FC = () => {
     },
     {
       title: 'Recupera Carritos',
-      description: 'Detecta ventas perdidas y envía WhatsApp.',
+      description: 'Reactiva ventas perdidas enviando descuentos atractivos vía WhatsApp.',
       icon: ShoppingCart,
       logos: [ShopifyIcon, WhatsAppIcon],
       badge: '+% Ventas',
@@ -315,7 +315,7 @@ const Services: React.FC = () => {
     },
     {
       title: 'Lectura Docs',
-      description: 'Digitaliza facturas y documentos automáticamente.',
+      description: 'Digitaliza y extrae automáticamente solo los datos clave de tus documentos.',
       icon: FileText,
       logos: [GoogleIcon],
       badge: '0% Error',
@@ -324,7 +324,7 @@ const Services: React.FC = () => {
     },
     {
       title: 'Agentes Voz',
-      description: 'IA que contesta llamadas y agenda citas.',
+      description: 'IA que contesta llamadas, resuelve dudas y gestiona tu agenda por ti.',
       icon: Mic,
       logos: [],
       badge: 'IA Voz',
@@ -333,7 +333,7 @@ const Services: React.FC = () => {
     },
     {
       title: 'Prospección B2B',
-      description: 'Contacta clientes ideales automáticamente.',
+      description: 'Contacta automáticamente a tu cliente ideal enviando tus servicios a prospectos.',
       icon: Target,
       logos: [LinkedInIcon, HubSpotIcon],
       badge: 'Outreach',
@@ -351,7 +351,7 @@ const Services: React.FC = () => {
     },
     {
       title: 'Califica Leads',
-      description: 'Filtra prospectos y traspasa los listos.',
+      description: 'Filtra interesados en automático y entrega al equipo solo ventas listas para cerrar.',
       icon: Check,
       logos: [WhatsAppIcon, HubSpotIcon],
       badge: 'Qualify',
@@ -360,7 +360,7 @@ const Services: React.FC = () => {
     },
     {
       title: 'Integraciones',
-      description: 'Conecta tu CRM, Calendario y WhatsApp.',
+      description: 'Unifica CRM, calendario y mensajería para una gestión centralizada.',
       icon: Workflow,
       logos: [SlackIcon, HubSpotIcon],
       badge: 'Unified',
@@ -369,7 +369,7 @@ const Services: React.FC = () => {
     },
     {
       title: 'Agente Custom',
-      description: 'IA experta en tu negocio para consultas.',
+      description: 'Tu propio experto IA entrenado para resolver consultas y tareas de tu negocio.',
       icon: Bot,
       logos: [OpenAIIcon, AnthropicIcon],
       badge: 'Custom AI',
